@@ -1,0 +1,6 @@
+#slideshow-home{position:relative}
+#slideshow-home>.rsContent{position:absolute;inset:0;opacity:0;transition:opacity .8s ease}
+#slideshow-home>.rsContent.legacy-active{opacity:1}.legacy-map{display:block;width:100%;height:380px;border:0;background:#eee}
+.legacy-contact-photo{display:block;width:100%;max-height:300px;object-fit:cover}
+@media(max-width:767px){.legacy-contact-photo{max-width:300px;margin:0 auto 20px}.legacy-map{height:300px}}
+.testo{height:0;opacity:0;overflow:hidden}.testo-visibile{height:auto;opacity:1;transition:visibility 0s,opacity .4s linear}.arrow{display:inline-block;width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:6px solid #666;vertical-align:middle;transition:transform .4s ease}.arrow-active{transform:rotateZ(90deg)}.box-arrow{width:10px;margin:8px 0 0;padding-right:5px}
